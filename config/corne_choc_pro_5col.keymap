@@ -80,7 +80,7 @@
             bindings = <
                 &kp Q       &kp W       &kp F        &kp P        &kp B &kp C_MUTE &kp C_PP &kp J &kp L        &kp U        &kp Y            &kp SQT
                 &mt LGUI A  &mt LALT R  &mt LCTRL S  &mt LSHFT T  &kp G &kp LALT   &kp RALT &kp M &mt RSHFT N  &mt RCTRL E  &mt LALT I       &mt RGUI O
-                &kp Z       &hmr RALT X  &kp C        &kp D        &kp V                     &kp K &kp H        &kp COMMA    &hml RALT DOT     &kp FSLH
+                &kp Z       &hml RALT X  &kp C        &kp D        &kp V                     &kp K &kp H        &kp COMMA    &hmr RALT DOT     &kp FSLH
                                               &lt MEDIA ESC &lt NAV SPACE &lt FUN TAB      &lt SYM RET &lt NUM BSPC &lt ADJUST DEL
             >;
         };
